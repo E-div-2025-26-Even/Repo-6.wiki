@@ -3,26 +3,7 @@
 <head>
     <title>Virtual Implementation</title>
 
-    <style>
-        body{
-            font-family: Arial, sans-serif;
-            margin:40px;
-        }
 
-        h1,h2,h3,h4{
-            text-align:center;
-        }
-
-        img{
-            display:block;
-            margin:auto;
-            border:1px solid #ccc;
-        }
-
-        p{
-            text-align:center;
-        }
-    </style>
 
 </head>
 
