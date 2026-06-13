@@ -123,7 +123,9 @@
 
 <h2>6.5 Bill of Materials</h2>
 
-<img src="PASTE_BOM_IMAGE_PATH_HERE" width="90%">
+<img width="499" height="687" alt="Screenshot 2026-06-13 at 4 14 56 PM" src="https://github.com/user-attachments/assets/db125763-aa7e-41f0-a4a1-bc66a26a2890" />
+<img width="465" height="603" alt="Screenshot 2026-06-13 at 4 15 07 PM" src="https://github.com/user-attachments/assets/8c5f2fae-3829-4f4c-9743-53ecfa88ae87" />
+
 <p><b>Figure 6.16:</b> Bill of Materials of Smart Baby Cradle System</p>
 
 </body>
