@@ -21,27 +21,28 @@
 <h2>6.1 2D Sketches of All Parts</h2>
 
 <h3>Part 1</h3>
-<img src="<img width="441" height="614" alt="Screenshot 2026-06-12 at 11 42 13 PM" src="https://github.com/user-attachments/assets/286ba01e-1694-445a-a1e5-6fa6417b3df4" />" width="80%">
+<img width="441" height="614" alt="Screenshot 2026-06-12 at 11 42 13 PM" src="https://github.com/user-attachments/assets/e0f58478-2432-4307-abcc-fbb76f94b229" />
+
 <p><b>Figure 6.1:</b> Part 1 - 2D Sketch</p>
 
 <h3>Part 2</h3>
-<img src="<img width="686" height="661" alt="Screenshot 2026-06-12 at 11 42 36 PM" src="https://github.com/user-attachments/assets/f0f2e34c-cf0a-444f-9dad-b78029427214" />" width="80%">
+<img width="686" height="661" alt="Screenshot 2026-06-12 at 11 42 36 PM" src="https://github.com/user-attachments/assets/566eb837-6e29-402a-be81-42a08cd86fbe" />
 <p><b>Figure 6.2:</b> Part 2 - 2D Sketch</p>
 
 <h3>Part 3</h3>
-<img src="<img width="795" height="608" alt="Screenshot 2026-06-12 at 11 42 45 PM" src="https://github.com/user-attachments/assets/8e34b0f3-0909-41f4-adaa-8f157ce340b7" />" width="80%">
+<img width="795" height="608" alt="Screenshot 2026-06-12 at 11 42 45 PM" src="https://github.com/user-attachments/assets/48c8cc7f-bfcc-42a3-9f13-d54b8ad555cd" />
 <p><b>Figure 6.3:</b> Part 3 - 2D Sketch</p>
 
 <h3>Part 4</h3>
-<img src="<img width="555" height="607" alt="Screenshot 2026-06-12 at 11 43 03 PM" src="https://github.com/user-attachments/assets/6d2a15b8-3e53-48c8-8dcb-1cde1220565e" />" width="80%">
+<img width="555" height="607" alt="Screenshot 2026-06-12 at 11 43 03 PM" src="https://github.com/user-attachments/assets/76e5e184-e428-4056-a1e9-bdd0bb99e7d8" />
 <p><b>Figure 6.4:</b> Part 4 - 2D Sketch</p>
 
 <h3>Part 5</h3>
-<img src="<img width="962" height="658" alt="Screenshot 2026-06-12 at 11 43 24 PM" src="https://github.com/user-attachments/assets/ba455432-5fad-487e-a46d-74e6ef688066" />" width="80%">
+<img width="962" height="658" alt="Screenshot 2026-06-12 at 11 43 24 PM" src="https://github.com/user-attachments/assets/eadc481c-60e2-47ea-bc90-d9abf494326d" />
 <p><b>Figure 6.5:</b> Part 5 - 2D Sketch</p>
 
 <h3>Part 6</h3>
-<img src="<img width="689" height="479" alt="Screenshot 2026-06-12 at 11 43 32 PM" src="https://github.com/user-attachments/assets/c23cbc6b-28e0-4213-b94a-d799d967a16f" />" width="80%">
+<img width="689" height="479" alt="Screenshot 2026-06-12 at 11 43 32 PM" src="https://github.com/user-attachments/assets/0c62ae86-802a-42db-b3c7-f58763d304e3" />
 <p><b>Figure 6.6:</b> Part 6 - 2D Sketch</p>
 
 <br><br>
@@ -59,27 +60,26 @@
 <h3>6.2.1 3D Parts</h3>
 
 <h4>Part 1</h4>
-<img src="<img width="920" height="807" alt="Screenshot 2026-06-12 at 11 49 53 PM" src="https://github.com/user-attachments/assets/9d859b25-aee4-4f5b-8522-4abe291fb11c" />" width="80%">
+<img width="920" height="807" alt="Screenshot 2026-06-12 at 11 49 53 PM" src="https://github.com/user-attachments/assets/ca979008-5314-44fb-a1dd-2eaa97e83c8a" />
 <p><b>Figure 6.7:</b> Part 1 - 3D Model</p>
 
 <h4>Part 2</h4>
-<img src="<img width="797" height="770" alt="Screenshot 2026-06-12 at 11 50 05 PM" src="https://github.com/user-attachments/assets/27fcf2f9-325d-428b-807d-a5ba4397e596" />" width="80%">
-<p><b>Figure 6.8:</b> Part 2 - 3D Model</p>
+<img width="797" height="770" alt="Screenshot 2026-06-12 at 11 50 05 PM" src="https://github.com/user-attachments/assets/4cdcdf55-5820-43fa-a803-359f7a25f81f" /><p><b>Figure 6.8:</b> Part 2 - 3D Model</p>
 
 <h4>Part 3</h4>
-<img src="<img width="811" height="796" alt="Screenshot 2026-06-12 at 11 50 15 PM" src="https://github.com/user-attachments/assets/8b2904e8-524f-4707-9016-1111d4809dbb" />" width="80%">
+<img width="811" height="796" alt="Screenshot 2026-06-12 at 11 50 15 PM" src="https://github.com/user-attachments/assets/7abef58a-b01d-4b25-b18d-45a8d9fd1ff2" />
 <p><b>Figure 6.9:</b> Part 3 - 3D Model</p>
 
 <h4>Part 4</h4>
-<img src="<img width="522" height="755" alt="Screenshot 2026-06-12 at 11 50 25 PM" src="https://github.com/user-attachments/assets/22191679-13b6-4114-ab38-97168567531f" />" width="80%">
+<img width="522" height="755" alt="Screenshot 2026-06-12 at 11 50 25 PM" src="https://github.com/user-attachments/assets/862e909a-02c7-4e6d-afe4-1b2e356f5c96" />
 <p><b>Figure 6.10:</b> Part 4 - 3D Model</p>
 
 <h4>Part 5</h4>
-<img src="<img width="449" height="797" alt="Screenshot 2026-06-12 at 11 50 34 PM" src="https://github.com/user-attachments/assets/ecf59bbc-d14a-4ecb-a8ec-e55d81e1dc54" />" width="80%">
+<img width="449" height="797" alt="Screenshot 2026-06-12 at 11 50 34 PM" src="https://github.com/user-attachments/assets/d5f15589-0a53-4367-be9b-0240c7866ee3" />
 <p><b>Figure 6.11:</b> Part 5 - 3D Model</p>
 
 <h4>Part 6</h4>
-<img src="<img width="804" height="818" alt="Screenshot 2026-06-12 at 11 50 55 PM" src="https://github.com/user-attachments/assets/0d9875d9-e75c-4413-ba63-71b674656c5f" />" width="80%">
+<img width="804" height="818" alt="Screenshot 2026-06-12 at 11 50 55 PM" src="https://github.com/user-attachments/assets/3fcf8c61-9d4a-43fb-92f0-e5511a2aec1a" />
 <p><b>Figure 6.12:</b> Part 6 - 3D Model</p>
 
 <br><br>
@@ -90,7 +90,7 @@
 
 <h3>6.2.2 3D Assembly</h3>
 
-<img src="<img width="1003" height="749" alt="Screenshot 2026-06-12 at 11 49 28 PM" src="https://github.com/user-attachments/assets/4bbe1cda-e8e8-408d-aa65-5a26ac988249" />" width="85%">
+<img width="1003" height="749" alt="Screenshot 2026-06-12 at 11 49 28 PM" src="https://github.com/user-attachments/assets/2b3fa5aa-56b9-4be9-a8f8-eefbcb86f09e" />
 <p><b>Figure 6.13:</b> Final Assembly of Smart Baby Cradle</p>
 
 <br><br>
@@ -128,3 +128,4 @@
 
 </body>
 </html>
+
