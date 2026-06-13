@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/b3bd78a2-0930-4c44-ab5a-2aaa7fdc6fea
 
 <h2>7.4 BOM Sheet</h2>
 
-<img src="PASTE_BOM_SHEET_IMAGE_PATH_HERE" width="95%">
+<img width="587" height="712" alt="Screenshot 2026-06-13 at 9 11 59 AM" src="https://github.com/user-attachments/assets/821757b0-2e8e-4752-8789-67b34bec21e9" />
 
 <p>
 <b>Figure 7.4:</b> Bill of Materials (BOM) Sheet
